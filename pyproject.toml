@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vitally-high-level-summary"
+version = "0.1.0"
+description = "Daily Vitally account high-level summaries with Zendesk updates."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "python-dotenv>=1.0.1",
+  "requests>=2.32.3",
+]
+
+[project.scripts]
+vitally-summary = "vitally_summary.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
